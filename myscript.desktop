@@ -1,0 +1,9 @@
+[Desktop Entry]
+Version=1.0
+Type=Application
+Name=My Script
+Comment=Description of what the script does
+Exec=bash /home/nagu/Desktop/sh.sh
+Icon=/home/nagu/Downloads/Scorpion.png
+Terminal=true
+
